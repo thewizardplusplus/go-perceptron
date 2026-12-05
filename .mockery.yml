@@ -8,6 +8,7 @@ formatter: "goimports"
 packages:
   github.com/thewizardplusplus/go-perceptron:
     interfaces:
+      ActivationFunc:
       WeightInitializer:
   github.com/thewizardplusplus/go-perceptron/random-generators:
     interfaces:

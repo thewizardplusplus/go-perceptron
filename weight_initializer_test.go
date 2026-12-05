@@ -10,8 +10,6 @@ import (
 )
 
 func TestWeightInitializerFunc_InitWeight(test *testing.T) {
-	type namedFloat64 float64
-
 	testWeightInitializerFunc_InitWeight[float64](test)
 	testWeightInitializerFunc_InitWeight[float32](test)
 	testWeightInitializerFunc_InitWeight[namedFloat64](test)
