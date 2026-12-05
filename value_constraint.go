@@ -7,3 +7,5 @@ import (
 type ValueConstraint interface {
 	constraints.Float
 }
+
+type DefaultValueType float64

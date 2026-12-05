@@ -24,7 +24,7 @@ type ReLUOptions[ValueType perceptron.ValueConstraint] struct {
 	CustomZeroDerivative mo.Option[ValueType] // must be in [NegativeSlope, 1]
 }
 
-var _ perceptron.ActivationFunc[float64] = ReLU[float64]{}
+var _ perceptron.ActivationFunc[perceptron.DefaultValueType] = ReLU[perceptron.DefaultValueType]{}
 
 type ReLU[ValueType perceptron.ValueConstraint] struct {
 	options ReLUOptions[ValueType]

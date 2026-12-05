@@ -6,7 +6,7 @@ import (
 	"github.com/thewizardplusplus/go-perceptron"
 )
 
-var _ perceptron.ActivationFunc[float64] = Sigmoid[float64]{}
+var _ perceptron.ActivationFunc[perceptron.DefaultValueType] = Sigmoid[perceptron.DefaultValueType]{} //nolint:lll
 
 type Sigmoid[ValueType perceptron.ValueConstraint] struct{}
 

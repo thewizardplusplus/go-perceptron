@@ -6,7 +6,7 @@ import (
 	"github.com/thewizardplusplus/go-perceptron"
 )
 
-var _ perceptron.ActivationFunc[float64] = Tanh[float64]{}
+var _ perceptron.ActivationFunc[perceptron.DefaultValueType] = Tanh[perceptron.DefaultValueType]{}
 
 type Tanh[ValueType perceptron.ValueConstraint] struct{}
 

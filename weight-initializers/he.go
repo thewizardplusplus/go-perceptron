@@ -8,7 +8,7 @@ import (
 	randomGenerators "github.com/thewizardplusplus/go-perceptron/random-generators"
 )
 
-var _ perceptron.WeightInitializer[float64] = He[float64]{}
+var _ perceptron.WeightInitializer[perceptron.DefaultValueType] = He[perceptron.DefaultValueType]{}
 
 type He[ValueType perceptron.ValueConstraint] struct {
 	base[ValueType]

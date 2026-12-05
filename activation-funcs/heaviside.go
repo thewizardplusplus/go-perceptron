@@ -25,7 +25,7 @@ type HeavisideOptions[ValueType perceptron.ValueConstraint] struct {
 	SurrogateGradientSource   mo.Option[SurrogateGradientSource[ValueType]]
 }
 
-var _ perceptron.ActivationFunc[float64] = Heaviside[float64]{}
+var _ perceptron.ActivationFunc[perceptron.DefaultValueType] = Heaviside[perceptron.DefaultValueType]{} //nolint:lll
 
 type Heaviside[ValueType perceptron.ValueConstraint] struct {
 	options HeavisideOptions[ValueType]
